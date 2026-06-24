@@ -49,7 +49,7 @@ export default function Hero() {
   name: "Rudra Mankar",
   role: "Full Stack Developer",
   stack: ["React", "Node",
-         "MongoDB", "AWS"],
+         "Supabase"],
   mindset: "ship, learn, repeat"
 };`}</pre>
           </div>
